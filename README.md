@@ -16,14 +16,29 @@ The Interns working on this project are:
 Mentor: Saber Omidi
 ## Six-Week Plan
 
-| Weeks | Main Topic | Saber's Task                         | Jimmy's Task                                 | Pat's Tasks                | Date                |
-| ----- | ---------- | ------------------------------------ | -------------------------------------------- | -------------------------- | ------------------- |
-| 1     | Basics     | Read their report by the end of week | Search and learn basics in Python and GitHub | Search and learn about ROS | Jun 29th–July 2th   |
-| 2     | -          | -                                    | -                                            | -                          | July 7th–July 13th  |
-| 3     | -          | -                                    | -                                            | -                          | July 14th–July 20th |
-| 4     | -          | -                                    | -                                            | -                          | July 21st–July 27th |
-| 5     | -          | -                                    | -                                            | -                          | July 28th–Aug 3rd   |
-| 6     | -          | -                                    | -                                            | -                          | Aug 4th–Aug 10th    |
+# ros-niim-intern
+
+## Main Goals
+
+## Students
+
+The interns working on this project are:
+
+* Jimmy
+* Pat
+
+Mentor: Saber Omidi
+
+## Six-Week Plan
+
+| Weeks | Main Topic | Saber's Task                         | Jimmy's Task                                 | Pat's Tasks                | Date                        |
+| ----- | ---------- | ------------------------------------ | -------------------------------------------- | -------------------------- | --------------------------- |
+| 1     | Basics     | Read their report by the end of week | Search and learn basics in Python and GitHub | Search and learn about ROS | Mon, Jun 29 – Thu, July 2   |
+| 2     | -          | -                                    | -                                            | -                          | Tue, July 7 – Fri, July 10  |
+| 3     | -          | -                                    | -                                            | -                          | Mon, July 13 – Fri, July 17 |
+| 4     | -          | -                                    | -                                            | -                          | Mon, July 20 – Fri, July 24 |
+| 5     | -          | -                                    | -                                            | -                          | Mon, July 27 – Fri, July 31 |
+| 6     | -          | -                                    | -                                            | -                          | Mon, Aug 3 – Fri, Aug 7     |
 
 
 
