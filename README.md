@@ -18,7 +18,7 @@ Mentor: Saber Omidi
 
 | Week   | Main Topic                     | Goals                                                                                               | Expected Outcome                                                                               |
 | ------ | ------------------------------ | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| Week 1 | GitHub and ROS2 Introduction   | Learn how to use GitHub, understand the repository structure, and review basic ROS2 concepts.       | Students can access the repository, update their own folders, and understand the project goal. |
+| Week 1 |   |        |  |
 | Week 2 | Robot Setup and Basic Commands | Set up the robot, connect to the Raspberry Pi, test the robot, and learn basic ROS2 commands.       | Students can connect to the robot and list/check ROS2 topics.                                  |
 | Week 3 | Sensor Data and Python Nodes   | Read basic sensor data such as LiDAR, camera, or odometry, and write simple Python ROS2 nodes.      | Students can run a simple ROS2 Python program and read sensor information.                     |
 | Week 4 | Basic Motion and Safety        | Test basic driving commands, understand robot motion, and create a simple safety behavior.          | The robot can move safely and stop when needed.                                                |
