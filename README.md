@@ -41,10 +41,13 @@ Mentor: Saber Omidi
 | 6     | -          | -                                    | -                                            | -                          | Aug 3 – Aug 7 |
 
 
+## TO DO 
+1- make files in your own directory. Then, write down what you learned during the first week.
+
+
+
 
 ## Repository Structure
-
-
 ```text
 ros-niim-intern/
   README.md
