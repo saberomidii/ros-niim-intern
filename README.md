@@ -9,12 +9,11 @@
 ## Students
 
 The Interns working on this project are:
-* Saber 
+
 * Jimmy
 * Pat
 
-Each student will have their own folder for notes, documentation, weekly progress, and code.
-
+Mentor: Saber Omidi
 ## Six-Week Plan
 
 | Week   | Main Topic                     | Goals                                                                                               | Expected Outcome                                                                               |
