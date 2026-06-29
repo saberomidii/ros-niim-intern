@@ -1,6 +1,12 @@
 # ros-niim-intern
 
+This repository documents our NIIM summer internship robot car project.
 
+The objective of this project is to develop foundational skills in GitHub, ROS2, Python, and robot programming. We will utilize a small ROS2 race car to practice sensor integration, implement simple programs, and experiment with basic autonomous driving concepts.
+
+Throughout the project, Jimmy and Pat will maintain their notes, reports, and code in individual folders. Saber will use a separate folder to organize weekly plans, mentoring notes, and project updates.
+
+The initial objective is to maintain a simple and realistic project scope. Achieving basic robotic tasks, such as safe movement, obstacle avoidance, or simple path following, will be considered a successful outcome. Subsequently, the project may be enhanced by incorporating advanced control methods, route planning, simultaneous localization and mapping (SLAM), and Vicon system integration.
 
 ## Main Goals
 
