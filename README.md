@@ -33,12 +33,12 @@ Mentor: Saber Omidi
 
 | Weeks | Main Topic | Saber's Task                         | Jimmy's Task                                 | Pat's Tasks                | Date                   |
 | ----- | ---------- | ------------------------------------ | -------------------------------------------- | -------------------------- | ---------------------- |
-| 1     | Basics     | Read their report by the end of week | Search and learn basics in Python and GitHub | Search and learn about ROS | Jun 29 – Thu, July 2   |
-| 2     | -          | -                                    | -                                            | -                          | July 6 – Fri, July 10  |
-| 3     | -          | -                                    | -                                            | -                          | July 13 – Fri, July 17 |
-| 4     | -          | -                                    | -                                            | -                          | July 20 – Fri, July 24 |
-| 5     | -          | -                                    | -                                            | -                          | July 27 – Fri, July 31 |
-| 6     | -          | -                                    | -                                            | -                          | Aug 3 – Fri, Aug 7     |
+| 1     | Basics     | Read their report by the end of week | Search and learn basics in Python and GitHub | Search and learn about ROS | Jun 29 –  July 2   |
+| 2     | -          | -                                    | -                                            | -                          | July 6 –  July 10  |
+| 3     | -          | -                                    | -                                            | -                          | July 13 – July 17 |
+| 4     | -          | -                                    | -                                            | -                          | July 20 – July 24 |
+| 5     | -          | -                                    | -                                            | -                          | July 27 – July 31 |
+| 6     | -          | -                                    | -                                            | -                          | Aug 3 – Aug 7 |
 
 
 
