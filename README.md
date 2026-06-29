@@ -38,36 +38,3 @@ ros-niim-intern/
   ros2_ws/
     src/
 ```
-
-## Student Responsibilities
-
-Each student should:
-
-* Keep weekly notes in their own folder
-* Upload useful documentation
-* Save code they write or modify
-* Write down problems and solutions
-* Commit changes regularly
-* Ask questions when something does not work
-
-## Basic Git Workflow
-
-```bash
-git pull
-git status
-git add .
-git commit -m "Update weekly notes"
-git push
-```
-
-## Long-Term Direction
-
-After the six-week internship, this project can be expanded toward:
-
-* More advanced control algorithms
-* Path planning and motion planning
-* SLAM and map-based navigation
-* Vicon-based state estimation
-* LiDAR and camera sensor fusion
-* Safety-critical control algorithms
-* Research-level autonomous driving experiments
