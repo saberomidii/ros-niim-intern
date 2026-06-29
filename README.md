@@ -29,14 +29,21 @@ Mentor: Saber Omidi
 
 ## Repository Structure
 
+
 ```text
 ros-niim-intern/
   README.md
-  docs/
-  Saber/
-  J/
-    jimmy/
-    pat/
-  ros2_ws/
-    src/
+
+  Docs/
+    Saber/
+
+    Jimmy/
+      README.md
+
+
+    Pat/
+      README.md
+
 ```
+
+
