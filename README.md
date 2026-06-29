@@ -28,11 +28,6 @@ The Interns working on this project are:
 * Pat
 
 Mentor: Saber Omidi
-## Six-Week Plan
-
-# ros-niim-intern
-
-## Main Goals
 
 ## Students
 
