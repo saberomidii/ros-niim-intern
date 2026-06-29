@@ -33,17 +33,13 @@ Mentor: Saber Omidi
 ```text
 ros-niim-intern/
   README.md
-
   Docs/
-    Saber/
-
+    Saber/  
+      README.md
     Jimmy/
       README.md
-
-
     Pat/
       README.md
-
 ```
 
 
