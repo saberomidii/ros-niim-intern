@@ -29,15 +29,6 @@ The Interns working on this project are:
 
 Mentor: Saber Omidi
 
-## Students
-
-The interns working on this project are:
-
-* Jimmy
-* Pat
-
-Mentor: Saber Omidi
-
 ## Six-Week Plan
 
 | Weeks | Main Topic | Saber's Task                         | Jimmy's Task                                 | Pat's Tasks                | Date              |
