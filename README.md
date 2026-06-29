@@ -33,8 +33,8 @@ Mentor: Saber Omidi
 ros-niim-intern/
   README.md
   docs/
-  tasks/
-  students/
+  Saber/
+  J/
     jimmy/
     pat/
   ros2_ws/
