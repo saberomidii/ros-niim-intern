@@ -1,30 +1,15 @@
 # ros-niim-intern
 
-ROS2 and Python-based race car project for the NIIM summer internship.
 
-This repository is created to organize our summer race car project. The main goal is to help students learn GitHub, ROS2, Python programming, robot setup, sensor data collection, and basic autonomous driving using a ROS2-based race car platform.
-
-The project will start with simple tasks, such as understanding GitHub, learning basic ROS2 commands, connecting to the robot, reading sensor data, and writing simple Python programs. After that, we will gradually move toward more advanced tasks, such as LiDAR-based obstacle avoidance, path following, autonomous driving, and future control or path-planning algorithm development.
-
-The robot platform will include an onboard Raspberry Pi, but we will also use a laptop as the main development tool. The laptop will be used to write programs, connect to the robot, run and debug ROS2 programs, and view robot data. If the students have their own laptops, they can use them to write and test their code.
-
-The first six-week goal is not to build a perfect autonomous race car. Even completing a simple working mission, such as driving forward safely, avoiding obstacles using LiDAR, or following a basic path, would be a great result. After the first working demo, we can continue improving the platform by adding more advanced control algorithms, path-planning methods, SLAM, and additional sensors such as Vicon motion capture.
 
 ## Main Goals
 
-* Learn GitHub basics
-* Learn ROS2 basics
-* Learn Python programming for robotics
-* Set up and test the race car platform
-* Read and understand LiDAR, camera, and odometry data
-* Write simple ROS2 nodes
-* Complete a basic autonomous driving mission
-* Build a foundation for future control, planning, SLAM, and Vicon integration
+
 
 ## Students
 
-The students working on this project are:
-
+The Interns working on this project are:
+* Saber 
 * Jimmy
 * Pat
 
