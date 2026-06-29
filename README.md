@@ -42,7 +42,7 @@ Mentor: Saber Omidi
 
 
 ## TO DO 
-1- make files in your own directory. Then, write down what you learned during the first week.
+1- Make files in your own directory. Then, write down what you learned during the first week.
 
 
 
