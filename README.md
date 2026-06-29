@@ -16,9 +16,9 @@ The Interns working on this project are:
 Mentor: Saber Omidi
 ## Six-Week Plan
 
-| Weeks | Main Topic | Saber's Task | Jimmy's Task | Pat's Tasks | 
-| --- | --- | --- | --- | --- |
-| 1 |   |        |  |
+| Weeks | Main Topic | Saber's Task | Jimmy's Task | Pat's Tasks | Data | 
+| ----- | ---------- | ------------ | ------------ | ----------- | ---- |
+
 
 ## Repository Structure
 
