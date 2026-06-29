@@ -10,6 +10,14 @@ The initial objective is to maintain a simple and realistic project scope. Achie
 
 ## Main Goals
 
+1. Learn the basics of GitHub, ROS2, and Python programming.
+2. Set up the race car platform and understand how to connect to it using a laptop.
+3. Learn how to use the ROS2 interface to communicate with the race car.
+4. Read simple sensor data from the robot, like LiDAR, camera, or movement data.
+5. Write simple Python/ROS2 programs to control the race car.
+6. Complete an easy, practical task with the race car, such as moving safely, stopping before obstacles, avoiding obstacles, or following a simple path.
+7. Keep notes, documentation, weekly progress, and code organized in GitHub.
+8. Build a base so we can later add more advanced control methods, path planning, SLAM, and Vicon system connection.
 
 
 ## Students
