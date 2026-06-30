@@ -1,1 +1,3 @@
 The first commit is done.
+30 June 2026
+  Today I learned the difference between Ubuntu and Windows. They are different softwares where Windows is more generally used, but Ubuntu is a supurb software used by programmers and developers. Today I also learned how to install Ubuntu, Linux, and other applications that will be used for Project Ros. I additionally brushed up on my Python coding skills. Along with my research I was able to hands on understand how to set up Ubuntu and Linux while simultaneously preserving Windows on my laptop. I have attached an example of code that I worked on and ran utilizing the terminal installed in Ubuntu. 
