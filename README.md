@@ -43,6 +43,8 @@ Mentor: Saber Omidi
 
 ## TO DO 
 1- Make files in your own directory. Then, write down what you learned during the first week.
+2- Install git in the terminal and push and pull in your local machine. 
+3- Install ROS on your machine
 
 
 
