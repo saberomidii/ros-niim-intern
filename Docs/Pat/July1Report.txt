@@ -1,0 +1,4 @@
+Pat Truong
+1 July 2026
+
+Today I learned how to install Ros2 on Linux and learned how to employ basic git commands: status, add, commit, message. I was able to research and learn new concepts associated with Ros, such as packages, workspaces, and new commands. Futhermore, I learned how to connect Github with my locale machine, allowing changes I make via txt documents in my files to change documents in Github as well through my terminal. 
