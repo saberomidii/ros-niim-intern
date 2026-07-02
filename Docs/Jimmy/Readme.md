@@ -8,3 +8,7 @@ Python speaks a language of its own, You just have to learn to specifics in orde
 parentheses, brackets and quotes plays an important role when printing words on python.
 Python has a specific operator that it understands such as symbol to describe wht you refering to.
 example: print( enjoy the intership program , name , duration of tghe program, research name)
+
+
+
+# Jimmy Missed His Report on July frist. 
