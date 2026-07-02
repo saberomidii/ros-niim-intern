@@ -47,6 +47,7 @@ Mentor: Saber Omidi
 3. Install ROS2 on your machine.
 4. Practice minimal ROS2 commands such as `ros2 topic list`, `ros2 node list`, and `ros2 topic echo`.
 5. Learn about the ROS2 `turtlesim` model and run a simple example to move the turtle.
+6. Learn Nodes, topics, service, parameters, and actions.  
 
 
 
