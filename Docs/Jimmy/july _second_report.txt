@@ -1,4 +1,15 @@
 name: Jimmy Gousse
 date : 07/02/2026
+name: Jimmy Gousse
+date : 07/02/2026
+
+Today I learned how to use terminal to communicate , do research and specific codes on how to use it, for instance (change directory , space and destination ),how certain initials stand for (CD , LS PWD ) how to start ask a question using git at every beginning of the sentence.
+1) git pull origin main
+2) git status
+3) git add title name or
+4) git commit-m "message"
+5) git push origin main
+Using quotations on your sentences will most likely give you the answer that you are looking for.
+Ros is installed properly and its ready for use.
 
 
