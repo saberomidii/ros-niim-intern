@@ -42,10 +42,11 @@ Mentor: Saber Omidi
 
 
 ## TO DO 
-1. Make files in your own directory. Then, write down what you learned during the first week.
-2. Install Git in the terminal and push and pull on your local machine.
-3. Install ROS on your machine.
-4. Use minimal ROS commands.
+1. Create files in your own directory and write down what you learned during the first week.
+2. Install Git in the terminal and practice `push` and `pull` on your local machine.
+3. Install ROS2 on your machine, or learn how to access ROS2 through the robot/Raspberry Pi.
+4. Practice minimal ROS2 commands such as `ros2 topic list`, `ros2 node list`, and `ros2 topic echo`.
+5. Learn about the ROS2 `turtlesim` model and run a simple example to move the turtle.
 
 
 
