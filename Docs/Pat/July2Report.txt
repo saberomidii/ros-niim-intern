@@ -1,0 +1,7 @@
+Pat's Report for July 2nd, 2026
+
+Today I practiced with pulling prior to pushing. Futhermore I researched more regarding Ros, nodes, topics, commands, and how to simulate a visible object via turtlesim. I learned how the multiple executable a package can have, for instance, for turtlesim I was able to draw a square, having another turtle mimic another, moving the turtle via "turtle_teleop_key," and bringing the visible turtle to my computer screen. I used these tools to simulate a mini "Ros2 Robot," as it is similar in the sense that there are multiple nodes preforming tasks and sending messages.
+
+Utilizing resources, I learned about how nodes, with certain parameters and variables, preform singular tasks to publish to topics. Nodes can also call a service which can be though of literally, with a request and response system to manage an action: a system that involves a goal, feedback, and result.
+
+An actual example employing these definitions can be like a camera node as it publishes messages to topics. Those subscribed to that topic can use services to save a map as it uses actions to navigate to a designated position.
