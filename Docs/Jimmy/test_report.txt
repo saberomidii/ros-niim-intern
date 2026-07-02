@@ -1,1 +1,4 @@
-this Jimmy from his local machine
+name: Jimmy Gousse
+date : 07/01/2026
+
+Today I learned about ROS, It means Robot Operating system , it is a software that help you build robot application. I also learned that there is two types of Ros (ROS 1 and ROS 2). each one plays a different roles. I installed  ROS 1 on my computer and its ready to run. the main goal for Ros , it serves as a communication system between all the parts for them to work perfectly.
