@@ -1,0 +1,10 @@
+Pat Truong
+July 6 Report
+
+Today I learned more regarding Python, the turtle simulation, the different versions of ROS, and essential information regarding direction, velocity, etc. I attached the python file I worked with Saber and the png that came from it. On my own I ran the turtle simulation again where I employed the following command: 
+
+ros2 topic pub /turtle1/cmd_vel geometry_msgs/msg/Twist "{linear: {x: 2.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 1.8}}"
+
+This taught me more about topics, publishing data for nodes that are subscribed, and the message called Twist. I used this information to publish data and made the turtle go into a circle. In another table I was also able to see the changes in theta, x, and y values as the turtle moved. 
+
+Regarding the many ROS versions, I found that there are only three versions with LTS (long-term support): Lyrical Luth,  Jazzy, and Humble. Humble is not recommended as it is the oldest one with LTS, but it has outdated features. Jazzy is referred to as a common standard as it has been out for a while and is used in numerous tutorials. Lyrical Luth is the most recent, being released in May of 2026. In terms of the ROS Project, I believe we should use Jazzy because it is the most common, modern, actively supported, and reliable version of ROS as Humble uses older methods and Lyrical is in a way, "too new."
