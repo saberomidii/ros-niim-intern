@@ -31,14 +31,14 @@ Mentor: Saber Omidi
 
 ## Six-Week Plan
 
-| Weeks | Main Topic | Saber's Task                         | Jimmy's Task                                 | Pat's Tasks                | Date              |
-| ----- | ---------- | ------------------------------------ | -------------------------------------------- | -------------------------- | ----------------- |
-| 1     | Basics     | Read their report by the end of week | Search and learn basics in Python and GitHub | Search and learn about ROS | Jun 29 –  July 2  |
-| 2     | -          | -                                    | -                                            | -                          | July 6 –  July 10 |
-| 3     | -          | -                                    | -                                            | -                          | July 13 – July 17 |
-| 4     | -          | -                                    | -                                            | -                          | July 20 – July 24 |
-| 5     | -          | -                                    | -                                            | -                          | July 27 – July 31 |
-| 6     | -          | -                                    | -                                            | -                          | Aug 3 – Aug 7 |
+| Week | Main Topic           | Saber's Tasks                                                | Jimmy's Tasks                                         | Pat's Tasks                                | Date            |
+| ---- | -------------------- | ------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------ | --------------- |
+| 1    | Basics               | Review their reports by the end of the week                  | Learn the basics of Python and GitHub                 | Learn the basics of ROS                    | Jun 29 – Jul 2  |
+| 2    | Hardware Connections | Teach basic Python concepts and set up the race car hardware | Study different ROS versions and write a short report | Write basic Python code for a P controller | Jul 6 – Jul 10  |
+| 3    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 13 – Jul 17 |
+| 4    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 20 – Jul 24 |
+| 5    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 27 – Jul 31 |
+| 6    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Aug 3 – Aug 7   |
 
 
 ## TO DO 
