@@ -1,0 +1,6 @@
+Pat Truong
+July 7
+
+Today I used the computer that we will be using the ROS2 on and utilizing data I research the prior day, I found that Jazzy needed to be installed onto it. For a big chunk of the day I updated the Ubuntu version, installed Jazzy, and ROS2. Furthermore I researched how to make an ellipse using the turtlesim which required extensive code. I have attached the code file and a png showcasing the result of it. 
+
+Regarding the oval drawing python code, I learned how to create an executable that could be used in terminal to make the turtle create an oval. Though it will take some more practice and memorization, I was able to complete it. 
