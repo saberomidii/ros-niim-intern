@@ -41,13 +41,18 @@ Mentor: Saber Omidi
 | 6    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Aug 3 – Aug 7   |
 
 
-## TO DO 
+## TO DO
+
 1. Create files in your own directory and write down what you learned during the first week.
 2. Install Git in the terminal and practice `push` and `pull` on your local machine.
-3. Install ROS2 on your machine.
-4. Practice minimal ROS2 commands such as `ros2 topic list`, `ros2 node list`, and `ros2 topic echo`.
-5. Learn about the ROS2 `turtlesim` model and run a simple example to move the turtle.
-6. Learn Nodes, topics, service, parameters, and actions.  
+3. Install ROS 2 on your machine.
+4. Practice basic ROS 2 commands such as `ros2 topic list`, `ros2 node list`, and `ros2 topic echo`.
+5. Learn about the ROS 2 `turtlesim` package and run a simple example to move the turtle.
+6. Learn the main ROS 2 concepts: nodes, topics, services, parameters, and actions.
+7. Create an elliptical trajectory using `turtlesim`.
+8. Work with the Jazzy version of ROS 2.
+9. Learn about Gazebo and install the Gazebo integration packages for ROS 2 Jazzy.
+10. Run a minimal Gazebo example with ROS 2 Jazzy and practice sending simple commands to the simulated robot.
 
 
 
