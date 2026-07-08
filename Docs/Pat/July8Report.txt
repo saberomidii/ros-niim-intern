@@ -1,0 +1,4 @@
+Pat Truong
+8 July 2026
+
+Today I researched how to make a simple P Controller in python. I learned examples which I applied to my work in Gazebo today, where I made a car move forward. I attached the code as well. I installed Gazebo and learned more about creating publishers/subscriptions and nodes to make an object do an action. 
