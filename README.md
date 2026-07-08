@@ -34,7 +34,7 @@ Mentor: Saber Omidi
 | Week | Main Topic           | Saber's Tasks                                                | Jimmy's Tasks                                         | Pat's Tasks                                | Date            |
 | ---- | -------------------- | ------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------ | --------------- |
 | 1    | Basics               | Review their reports by the end of the week                  | Learn the basics of Python and GitHub                 | Learn the basics of ROS                    | Jun 29 – Jul 2  |
-| 2    | Software Connections | Teach basic Python concepts and set up the race car hardware | Study different ROS versions and write a short report | Write basic Python code for a P controller | Jul 6 – Jul 10  |
+| 2    | Software Connections | Teach basic Python concepts and Gazebo Connection to Ros2 | Study different ROS versions and write a short report | Write basic Python code for a P controller | Jul 6 – Jul 10  |
 | 3    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 13 – Jul 17 |
 | 4    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 20 – Jul 24 |
 | 5    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 27 – Jul 31 |
