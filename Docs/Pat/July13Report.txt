@@ -1,0 +1,4 @@
+Patrick Truong
+13 July 2026
+
+Today I edited my PID Controller code to make it more smooth and with acceleration and deceleration. Furthermore I programmed it with user input, allowing people who run it in Gazebo Sim the ability to continuously provide coordinates (x and y) which would make the blue car travel to that area. I also gave users the option to end or continue the program. With some extra time I also made a short code which moves the blue car's angle and position to rotate, making a circle. 
