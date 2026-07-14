@@ -1,0 +1,1 @@
+Today I worked on my Gazebo test projects and added while loops to prevent input error. I also started on working on collisions, but faced many setbacks which I will continue tomorrow fixing.
