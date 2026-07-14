@@ -31,14 +31,15 @@ Mentor: Saber Omidi
 
 ## Six-Week Plan
 
-| Week | Main Topic           | Saber's Tasks                                                | Jimmy's Tasks                                         | Pat's Tasks                                | Date            |
-| ---- | -------------------- | ------------------------------------------------------------ | ----------------------------------------------------- | ------------------------------------------ | --------------- |
-| 1    | Basics               | Review their reports by the end of the week                  | Learn the basics of Python and GitHub                 | Learn the basics of ROS                    | Jun 29 – Jul 2  |
-| 2    | Software Connections | Teach basic Python concepts and Gazebo Connection to Ros2 | Study different ROS versions and write a short report | Write basic Python code for a P controller | Jul 6 – Jul 10  |
-| 3    | Physics Engine & PID                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 13 – Jul 17 |
-| 4    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 20 – Jul 24 |
-| 5    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Jul 27 – Jul 31 |
-| 6    | TBD                  | TBD                                                          | TBD                                                   | TBD                                        | Aug 3 – Aug 7   |
+| Week | Main Topic                     | Saber's Tasks                                                                                                                                                                                                             | Jimmy's Tasks                                           | Pat's Tasks                                                                                                                                                                | Date            |
+| ---- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
+| 1    | Basics                         | Review their reports by the end of the week                                                                                                                                                                               | Learn the basics of Python and GitHub                   | Learn the basics of ROS 2                                                                                                                                                  | Jun 29 – Jul 2  |
+| 2    | Software Connections           | Teach basic Python concepts and explain the connection between Gazebo and ROS 2                                                                                                                                           | Study different ROS 2 versions and write a short report | Write basic Python code for a proportional controller                                                                                                                      | Jul 6 – Jul 10  |
+| 3    | Physics Engine and PID Control | Teach the basic concepts of control systems, including open-loop and closed-loop control, setpoints, tracking error, proportional control, and PID control. Review Pat’s Python code and Gazebo/ROS 2 simulation results. | ---------------                             | Implement and test a Python PID controller. Run simple scenarios in Gazebo using ROS 2, send commands to the simulated robot, read ROS 2 topics, and document the results. | Jul 13 – Jul 17 |
+| 4    | TBD                            | TBD                                                                                                                                                                                                                       | TBD                                                     | TBD                                                                                                                                                                        | Jul 20 – Jul 24 |
+| 5    | TBD                            | TBD                                                                                                                                                                                                                       | TBD                                                     | TBD                                                                                                                                                                        | Jul 27 – Jul 31 |
+| 6    | TBD                            | TBD                                                                                                                                                                                                                       | TBD                                                     | TBD                                                                                                                                                                        | Aug 3 – Aug 7   |
+
 
 
 ## TO DO
@@ -53,6 +54,8 @@ Mentor: Saber Omidi
 8. Work with the Jazzy version of ROS 2.
 9. Learn about Gazebo and install the Gazebo integration packages for ROS 2 Jazzy.
 10. Run a minimal Gazebo example with ROS 2 Jazzy and practice sending simple commands to the simulated robot.
+11. Using a PID Controller and playing with gains to remove the steady-state error.
+12. Run different scenarios with Gazebo, such as pointwise tracking. 
 
 
 
