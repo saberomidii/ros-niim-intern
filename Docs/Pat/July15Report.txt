@@ -1,0 +1,1 @@
+Today I fixed the bugs within my computer regarding the connection between ROS and Gazebo. I spent some time completing my previous test with the blue car as it moves to a designated location and I began work on using PID Controller mathematics to operate a simulated object/car in Gazebo Sim. 
