@@ -1,0 +1,1 @@
+Today I worked with the physical robot to connect it to terminal. I first connected to the same wifi, did "ssh pi@<ip address>," used docker exec -itt, and I tried to publish messages. For some reason nothing in terminal affected the robot's movement despite there displaying subscriptions. Tomorrow I will troubleshoot this. 
