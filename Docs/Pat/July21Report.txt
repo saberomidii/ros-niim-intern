@@ -1,0 +1,5 @@
+MENTORPI Robot
+Today I learned how to correctly connect it to the computer terminal but going on its hotspot, using SSH, and docker. I created a new package where I made a new executable which uses /cmd_vel as a publisher to move the robot. I also made it so that upon "ctrl + c," it would shut down and stop moving to prevent it from continuing forward. I will later design it to do more, specific, and complex things. As the robot also does not have up to date tools, I learned how to use vi to edit the code in terminal and other commands which helped. 
+
+Gazebo Sim
+In Gazebo Sim i just played around with the PID Controller, which I found good numbers for however I would like to make it go faster as it is currently slow. 
