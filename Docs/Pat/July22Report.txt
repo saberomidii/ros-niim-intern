@@ -1,0 +1,8 @@
+MentorPi
+Today I got really familiar with connecting to the robot via SSH and docker as I had to do it numerous times. I also learned how to download certain things from the Raspberry Pi, to the MentorPi container, and then to the PC using SCP.
+
+CSV + Numpy
+Using online resources I learned how to record the robot's position, store it into a CSV file, graph it, and then download the graph onto the computer. Using Numpy I was able to graph the robot's path that it took and I played around with it. I attached one of its paths to the repository which I noticed that despite the numerous attempts, it kept arching left for some reason and this was noticeable in each attempt.
+
+PID Controller
+Using past works, I began the process of implementing a PID Controller in the MentorPi robot. 
