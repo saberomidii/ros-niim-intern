@@ -1,0 +1,5 @@
+MentorPi
+Today I learned and practiced hands-on more with the MentorPi robot. I understood more about it read position and how the wheels functioned.
+
+PID Controller
+I worked a lot on my PID Controller for the robot. I was able to implement it inside via terminal. Though there are some small toubleshoot errors I believe I fixed them as it runs smoothly. Tomorrow I will play around with the gains as unlike Gazebo Sim, the robot cannot rotate to any angle while simultaneously staying still. 
