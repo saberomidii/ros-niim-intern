@@ -1,0 +1,1 @@
+Today I worked more with the ellipse but for some reason it keeps turning when the angle_error is practically 0 and it increases the angle error so I am confused on why its doing that when it shouldnt. I also researched information on how to start setting up the interface for the presentation which I will complete later this week.  
