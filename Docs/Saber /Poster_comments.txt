@@ -1,0 +1,25 @@
+The title is not informative. Use something like:
+
+**ROS Interface for a Car Robot**
+
+### Abstract
+
+It is better to have a clear abstract stating that we developed a simple interface in Python to control a robot using a PID controller. You can also add more details if needed.
+
+### Introduction
+
+Briefly discuss why we need this type of robot and why having an interface is necessary for developing advanced algorithms.
+
+Do not repeat information in the Introduction section.
+
+The turtle picture does not add any meaningful information here. Use graphs and pictures of the real robot moving, and include a clear picture of the robot later.
+
+Keep the PID controller results with different sets of (K_I), (K_P), and (K_D) gains. Label the x- and y-axes. The x-axis should represent time, and the y-axis should represent the destination error. Use real data from Gazebo with different controller gains, similar to what you used for the simulations.
+
+Also, add the equations of motion used in the Python code to describe the robot’s movement.
+
+Add a picture of the interface and show the robot’s actual path alongside the elliptical path you presented.
+
+Keep one section for the controller and interface, and include all of these items in that section.
+
+Make sure the Future Work section is shorter and contains only two or three points.
